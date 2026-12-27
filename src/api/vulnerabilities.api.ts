@@ -1,5 +1,7 @@
 import type {
+    ActiveVulnerabilitiesResponse,
     DiscoveryRemediationResponse,
+    ExposureResponse,
     FindingsBySeverityResponse,
     OrganizationsByExposureResponse,
     SecurityPostureResponse,
@@ -39,4 +41,16 @@ export function getOrganizationsByExposure() {
 
 export function getVulnerabilityAging() {
     return getJson<VulnerabilityAgingResponse>("/api/sentinel/v1/vulnerabilities/aging");
+}
+
+export function getVulnerabilityExposure(days?: number) {
+    const params = new URLSearchParams({ series: "created" });
+    if (days) {
+        params.set("days", String(days));
+    }
+    return getJson<ExposureResponse>(`/api/sentinel/v1/vulnerabilities/organizations-by-exposure?${params}`);
+}
+
+export function getActiveVulnerabilities() {
+    return getJson<ActiveVulnerabilitiesResponse>("/api/sentinel/v1/vulnerabilities/findings-by-severity?include=active");
 }
