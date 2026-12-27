@@ -11,7 +11,7 @@ function Vulnerabilities() {
     return (
         <div className="vulnerabilities-container">
             <h1>Vulnerability Intelligence</h1>
-            <p className="subtitle">Security posture and remediation overview</p>
+
             <div className="vulnerability-charts-grid">
                 <VulnerabilityFindingsBySeverity />
                 <VulnerabilityDiscoveryRemediation />
