@@ -6,7 +6,7 @@ import type {
     VulnerabilityAgingResponse,
 } from "../types/vulnerabilityDashboard";
 
-const API_BASE = import.meta.env.VITE_API_BASE_URL ?? "http://127.0.0.1:8000";
+const API_BASE = import.meta.env.VITE_API_BASE_URL ?? "";
 
 async function getJson<T>(path: string): Promise<T> {
     const response = await fetch(`${API_BASE}${path}`);
