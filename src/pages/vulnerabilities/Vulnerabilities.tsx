@@ -20,9 +20,9 @@ function Vulnerabilities() {
                 <div className="span-2">
                     <VulnerabilitySecurityPosture />
                 </div>
+                <VulnerabilityExposure />
+                <VulnerabilityAssignments />
             </div>
-            <VulnerabilityExposure />
-            <VulnerabilityAssignments />
         </div>
     )
 }
