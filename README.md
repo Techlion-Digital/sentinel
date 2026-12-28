@@ -4,6 +4,8 @@ Cybersecurity Dashboard
 
 This project is written in React with a Python FastAPI and PostgreSQL DB, all containerized on a Linux VPS. 
 
+We're using Rechart in order to show the data from the endpoints. 
+
 There is also a python worker which manipulates the data every second in order to simulate an ever changing, live dashboard. 
 
 The data is manipulated in the backend endpoints, and React is polling those endpoints. 
